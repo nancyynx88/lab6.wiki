@@ -24,3 +24,6 @@ https://github.com/nancyynx88/lab6/blob/master/ImageClassification_DT.scala
 ### Refer to Tutorial 6 for fuzzy image classification/object detection
 ### Refer to Tutorial 5 Spark API tutorial.
 ### Refer to Tutorial 3 Clarifei API tutorial.
+
+The packages for android studio took extremely long time to install. There are too many packages to install.
+
