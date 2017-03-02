@@ -1,7 +1,7 @@
 # 1.	Spark Programming:  
-# Write a spark program for the following Machine Learning Task.  
-# Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
-# In the Wiki Page, include a brief description of your dataset and your approach and results for image classification 
+## Write a spark program for the following Machine Learning Task.  
+## Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
+## In the Wiki Page, include a brief description of your dataset and your approach and results for image classification 
 
 The datasets are generated from the program "feature extraction". Then the image classification program (both random forest and decision tree used the result of feature extraction to process their result).
 
