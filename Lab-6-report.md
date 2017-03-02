@@ -27,3 +27,4 @@ https://github.com/nancyynx88/lab6/blob/master/ImageClassification_DT.scala
 
 The packages for android studio took extremely long time to install. There are too many packages to install.
 
+For the android APP. I have problem building it. It says failed to syn Gradle project. Fail to open zip file. I am still trying to fix it.
